@@ -3,9 +3,9 @@
 ## 📖 About Me  
 - 🎓 Pursuing **BE in Computer Science and Engineering**  
 - 🌱 Currently exploring **Machine Learning, Computer Vision, and Backend Development**  
-- 🛠️ Working on projects like ****, and **Drone Tracking Simulation**  
+- 🛠️ Working on projects like and **Drone Tracking and Detection** 
 - 🎨 Love combining **UI/UX Design** with functional software
-- ⚡ Hobbies :**Photography, Vediography, Animation, Trekking** 
+- ⚡ Hobbies :Photography, Videography, Photo/Video Editing
 - ⚡ Fun fact: I enjoy exploring **creative design ideas** alongside coding  
 
 ---
